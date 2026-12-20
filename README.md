@@ -14,11 +14,11 @@ The purpose of the project is to learn the full PCB workflow in KiCad: schematic
 
 **Schematic**
 
-![Schematic](https://github.com/MuhammedIrshadM1/Christmas-ornament/blob/main/Schematic.png)](https://github.com/MuhammedIrshadM1/Christmas-ornament/blob/main/Schematic.png)
+![Schematic](https://github.com/MuhammedIrshadM1/Christmas-ornament/blob/main/Schematic.png)
 
 **PCB layout**
 
-![PCB layout](https://github.com/MuhammedIrshadM1/Christmas-ornament/blob/main/PCB%20layout.png)](https://github.com/MuhammedIrshadM1/Christmas-ornament/blob/main/PCB%20layout.png)
+![PCB layout](https://github.com/MuhammedIrshadM1/Christmas-ornament/blob/main/PCB%20layout.png)
 
 ## Parts list
 
