@@ -1,6 +1,6 @@
 # Star LED Christmas Ornament
 
-![3D render of the board](PASTE_3D_RENDER_LINK_HERE)
+![3D render of the board](https://github.com/MuhammedIrshadM1/Christmas-ornament/blob/main/3d.png)
 
 A star-shaped PCB Christmas ornament with 10 LEDs that light up one after another. It has a hole at the top so you can hang it on a tree with a piece of string. Made for Hack Club Advent, Day 6.
 
