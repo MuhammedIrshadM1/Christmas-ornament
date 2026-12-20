@@ -18,7 +18,7 @@ The purpose of the project is to learn the full PCB workflow in KiCad: schematic
 
 **PCB layout**
 
-![PCB layout](PASTE_PCB_LINK_HERE)
+![PCB layout]([PASTE_PCB_LINK_HERE](https://github.com/MuhammedIrshadM1/Christmas-ornament/blob/main/PCB%20layout.png))
 
 ## Parts list
 
