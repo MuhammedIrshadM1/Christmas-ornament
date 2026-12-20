@@ -1,8 +1,7 @@
 # Star LED Christmas Ornament
 
-![3D render of the board](https://github.com/MuhammedIrshadM1/Christmas-ornament/blob/main/3d.png)
+![3D render of the board](https://raw.githubusercontent.com/MuhammedIrshadM1/Christmas-ornament/main/3d.png)
 
-A star-shaped PCB Christmas ornament with 10 LEDs that light up one after another. It has a hole at the top so you can hang it on a tree with a piece of string. Made for Hack Club Advent, Day 6.
 
 ## What it does
 
@@ -14,11 +13,11 @@ The purpose of the project is to learn the full PCB workflow in KiCad: schematic
 
 **Schematic**
 
-![Schematic](https://github.com/MuhammedIrshadM1/Christmas-ornament/blob/main/Schematic.png)
+![Schematic](https://raw.githubusercontent.com/MuhammedIrshadM1/Christmas-ornament/main/Schematic.png)
 
 **PCB layout**
 
-![PCB layout](https://github.com/MuhammedIrshadM1/Christmas-ornament/blob/main/PCB%20layout.png)
+![PCB layout](https://raw.githubusercontent.com/MuhammedIrshadM1/Christmas-ornament/main/PCB%20layout.png)
 
 ## Parts list
 
@@ -54,5 +53,11 @@ A "~" means the price is approximate.
 - `Christhmas-ornament.kicad_pcb` - PCB layout
 - `Christhmas-ornament.zip` - Gerber and drill files, ready to upload to a manufacturer
 
+## How to order
 
-Made by Muhammad Irshad with KiCad.
+1. Go to [jlcpcb.com](https://jlcpcb.com) and click **Order now**.
+2. Upload the Gerber zip file.
+3. Choose lead-free HASL, leave PCB Assembly turned off, and place the order.
+4. Solder the parts by hand.
+
+Made with KiCad.
