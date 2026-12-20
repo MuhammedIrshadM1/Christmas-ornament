@@ -1,0 +1,10 @@
+Comment,Designator,Quantity,Description
+NE555P,U3,1,555 timer IC
+CD4017,U2,1,Decade counter IC
+LED,"D1,D2,D3,D4,D5,D6,D7,D8,D9,D10",10,LED
+470,R15,1,Resistor 470 ohm
+1k,R13,1,Resistor 1k ohm
+50k,RV1,1,Potentiometer 50k
+0.01uF,C2,1,Capacitor 0.01 uF
+1uF,C3,1,Capacitor 1 uF
+Conn_01x02,J1,1,2-pin connector
